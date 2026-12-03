@@ -202,7 +202,7 @@ a{color:var(--red)}
         <p>Toutes les étapes de la transformation en une minute&nbsp;: état d'origine, préparation des pièces, peinture, montage du kit et sortie d'atelier.</p>
       </div>
       <video controls playsinline preload="metadata" poster="<?= $img ?>/reel-poster.jpg">
-        <source src="<?= get_stylesheet_directory_uri(); ?>/reel-g63-brabus.mp4" type="video/mp4">
+        <source src="<?= get_stylesheet_directory_uri(); ?>/img/reel-g63-brabus.mp4" type="video/mp4">
       </video>
     </div>
   </section>
